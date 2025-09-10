@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard - Add/Edit Career</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/admin-dashboard.css">
+</head>
+<body>
+    <div class="admin-container">
+        <!-- Sidebar -->
+        <nav class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <div class="sidebar-logo">
+                    <i class="fas fa-tachometer-alt"></i>
+                    <span class="sidebar-title">Admin Panel</span>
+                </div>
+                <button class="sidebar-toggle" id="sidebar-toggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+            <div class="sidebar-nav">
+                <div class="nav-item">
+                    <a href="index.html" class="nav-link">
+                        <i class="fas fa-home"></i>
+                        <span class="nav-text">Dashboard</span>
+                    </a>
+                </div>
+                <div class="nav-item">
+                    <a href="users.html" class="nav-link">
+                        <i class="fas fa-users"></i>
+                        <span class="nav-text">Users</span>
+                    </a>
+                    <div class="nav-submenu">
+                        <a href="users.html" class="nav-link">
+                            <i class="fas fa-list"></i>
+                            <span class="nav-text">User List</span>
+                        </a>
+                        <a href="user-detail.html" class="nav-link">
+                            <i class="fas fa-user"></i>
+                            <span class="nav-text">User Detail</span>
+                        </a>
+                    </div>
+                </div>
+                <div class="nav-item">
+                    <a href="careers.html" class="nav-link active">
+                        <i class="fas fa-briefcase"></i>
+                        <span class="nav-text">Careers</span>
+                    </a>
+                    <div class="nav-submenu">
+                        <a href="careers.html" class="nav-link">
+                            <i class="fas fa-list"></i>
+                            <span class="nav-text">Career List</span>
+                        </a>
+                        <a href="career-form.html" class="nav-link active">
+                            <i class="fas fa-plus"></i>
+                            <span class="nav-text">Add/Edit Career</span>
+                        </a>
+                    </div>
+                </div>
+                <div class="nav-item">
+                    <a href="quizzes.html" class="nav-link">
+                        <i class="fas fa-question-circle"></i>
+                        <span class="nav-text">Quizzes</span>
+                    </a>
+                    <div class="nav-submenu">
+                        <a href="quizzes.html" class="nav-link">
+                            <i class="fas fa-list"></i>
+                            <span class="nav-text">Question List</span>
+                        </a>
+                        <a href="quiz-form.html" class="nav-link">
+                            <i class="fas fa-plus"></i>
+                            <span class="nav-text">Add/Edit Question</span>
+                        </a>
+                        <a href="quiz-attempts.html" class="nav-link">
+                            <i class="fas fa-chart-bar"></i>
+                            <span class="nav-text">Quiz Attempts</span>
+                        </a>
+                    </div>
+                </div>
+                <div class="nav-item">
+                    <a href="multimedia.html" class="nav-link">
+                        <i class="fas fa-play-circle"></i>
+                        <span class="nav-text">Multimedia</span>
+                    </a>
+                    <div class="nav-submenu">
+                        <a href="multimedia.html" class="nav-link">
+                            <i class="fas fa-list"></i>
+                            <span class="nav-text">Media List</span>
+                        </a>
+                        <a href="multimedia-form.html" class="nav-link">
+                            <i class="fas fa-plus"></i>
+                            <span class="nav-text">Add/Edit Media</span>
+                        </a>
+                    </div>
+                </div>
+                <div class="nav-item">
+                    <a href="success-stories.html" class="nav-link">
+                        <i class="fas fa-star"></i>
+                        <span class="nav-text">Success Stories</span>
+                    </a>
+                    <div class="nav-submenu">
+                        <a href="success-stories.html" class="nav-link">
+                            <i class="fas fa-list"></i>
+                            <span class="nav-text">Story List</span>
+                        </a>
+                        <a href="success-story-form.html" class="nav-link">
+                            <i class="fas fa-plus"></i>
+                            <span class="nav-text">Add Story</span>
+                        </a>
+                    </div>
+                </div>
+                <div class="nav-item">
+                    <a href="resources.html" class="nav-link">
+                        <i class="fas fa-folder-open"></i>
+                        <span class="nav-text">Resources</span>
+                    </a>
+                    <div class="nav-submenu">
+                        <a href="resources.html" class="nav-link">
+                            <i class="fas fa-list"></i>
+                            <span class="nav-text">Resource List</span>
+                        </a>
+                        <a href="resource-form.html" class="nav-link">
+                            <i class="fas fa-plus"></i>
+                            <span class="nav-text">Add/Edit Resource</span>
+                        </a>
+                    </div>
+                </div>
+                <div class="nav-item">
+                    <a href="feedback.html" class="nav-link">
+                        <i class="fas fa-comments"></i>
+                        <span class="nav-text">Feedback</span>
+                    </a>
+                    <div class="nav-submenu">
+                        <a href="feedback.html" class="nav-link">
+                            <i class="fas fa-list"></i>
+                            <span class="nav-text">Feedback List</span>
+                        </a>
+                        <a href="feedback-detail.html" class="nav-link">
+                            <i class="fas fa-eye"></i>
+                            <span class="nav-text">Feedback Detail</span>
+                        </a>
+                        <a href="feedback-analytics.html" class="nav-link">
+                            <i class="fas fa-chart-pie"></i>
+                            <span class="nav-text">Analytics</span>
+                        </a>
+                    </div>
+                </div>
+                <div class="nav-item">
+                    <a href="reports.html" class="nav-link">
+                        <i class="fas fa-chart-line"></i>
+                        <span class="nav-text">Reports & Exports</span>
+                    </a>
+                </div>
+                <div class="nav-item">
+                    <a href="profile.html" class="nav-link">
+                        <i class="fas fa-user-cog"></i>
+                        <span class="nav-text">Admin Profile</span>
+                    </a>
+                </div>
+                <div class="nav-item">
+                    <a href="settings.html" class="nav-link">
+                        <i class="fas fa-cogs"></i>
+                        <span class="nav-text">Settings</span>
+                    </a>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <header class="page-header">
+                <div class="d-flex justify-content-between align-items-center">
+                    <div>
+                        <h1 class="page-title">Add/Edit Career</h1>
+                        <p class="page-subtitle">Create or modify career opportunities</p>
+                    </div>
+                    <a href="careers.html" class="btn btn-secondary">
+                        <i class="fas fa-arrow-left"></i> Back to Careers
+                    </a>
+                </div>
+            </header>
+
+            <div class="page-content">
+                <form class="needs-validation" novalidate>
+                    <!-- Basic Information -->
+                    <div class="card mb-4">
+                        <div class="card-header">
+                            <h3 class="card-title">Basic Information</h3>
+                        </div>
+                        <div class="card-body">
+                            <div class="form-row">
+                                <div class="form-group col-8">
+                                    <label class="form-label" for="careerTitle">Career Title *</label>
+                                    <input type="text" id="careerTitle" class="form-control" 
+                                           placeholder="e.g., Full Stack Developer" 
+                                           value="Full Stack Developer" required>
+                                </div>
+                                <div class="form-group col-4">
+                                    <label class="form-label" for="careerCategory">Category *</label>
+                                    <select id="careerCategory" class="form-control form-select" required>
+                                        <option value="">Select Category</option>
+                                        <option value="technology" selected>Technology</option>
+                                        <option value="healthcare">Healthcare</option>
+                                        <option value="finance">Finance</option>
+                                        <option value="marketing">Marketing</option>
+                                        <option value="design">Design</option>
+                                        <option value="education">Education</option>
+                                        <option value="engineering">Engineering</option>
+                                        <option value="sales">Sales</option>
+                                    </select>
+                                </div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label class="form-label" for="careerDescription">Description *</label>
+                                <textarea id="careerDescription" class="form-control" rows="4" 
+                                          placeholder="Provide a detailed description of this career path..." required>Build end-to-end web applications using modern technologies like React, Node.js, and databases. Work with cross-functional teams to deliver high-quality software solutions.</textarea>
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group col-6">
+                                    <label class="form-label" for="salaryMin">Minimum Salary ($)</label>
+                                    <input type="number" id="salaryMin" class="form-control" 
+                                           placeholder="75000" value="75000">
+                                </div>
+                                <div class="form-group col-6">
+                                    <label class="form-label" for="salaryMax">Maximum Salary ($)</label>
+                                    <input type="number" id="salaryMax" class="form-control" 
+                                           placeholder="120000" value="120000">
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label class="form-label" for="demandLevel">Demand Level *</label>
+                                <select id="demandLevel" class="form-control form-select" required>
+                                    <option value="">Select Demand Level</option>
+                                    <option value="low">Low</option>
+                                    <option value="medium">Medium</option>
+                                    <option value="high" selected>High</option>
+                                    <option value="very-high">Very High</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Skills and Requirements -->
+                    <div class="card mb-4">
+                        <div class="card-header">
+                            <h3 class="card-title">Skills and Requirements</h3>
+                        </div>
+                        <div class="card-body">
+                            <div class="form-group">
+                                <label class="form-label" for="skillsRequired">Skills Required</label>
+                                <div class="d-flex gap-2 mb-2">
+                                    <input type="text" id="skillInput" class="form-control" 
+                                           placeholder="Enter a skill and press Enter">
+                                    <button type="button" class="btn btn-primary" onclick="addSkill()">
+                                        <i class="fas fa-plus"></i> Add
+                                    </button>
+                                </div>
+                                <div id="skillsList" class="d-flex flex-wrap gap-2">
+                                    <span class="badge badge-primary" style="padding: 0.5rem 0.75rem; font-size: 0.875rem;">
+                                        JavaScript <button type="button" class="btn-close" onclick="removeSkill(this)">×</button>
+                                    </span>
+                                    <span class="badge badge-primary" style="padding: 0.5rem 0.75rem; font-size: 0.875rem;">
+                                        React <button type="button" class="btn-close" onclick="removeSkill(this)">×</button>
+                                    </span>
+                                    <span class="badge badge-primary" style="padding: 0.5rem 0.75rem; font-size: 0.875rem;">
+                                        Node.js <button type="button" class="btn-close" onclick="removeSkill(this)">×</button>
+                                    </span>
+                                    <span class="badge badge-primary" style="padding: 0.5rem 0.75rem; font-size: 0.875rem;">
+                                        SQL <button type="button" class="btn-close" onclick="removeSkill(this)">×</button>
+                                    </span>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label class="form-label" for="education">Education Requirements</label>
+                                <textarea id="education" class="form-control" rows="3" 
+                                          placeholder="List education requirements...">Bachelor's degree in Computer Science or related field, or equivalent experience</textarea>
+                            </div>
+
+                            <div class="form-group">
+                                <label class="form-label" for="experience">Experience Level</label>
+                                <select id="experience" class="form-control form-select">
+                                    <option value="">Select Experience Level</option>
+                                    <option value="entry">Entry Level (0-2 years)</option>
+                                    <option value="mid" selected>Mid Level (2-5 years)</option>
+                                    <option value="senior">Senior Level (5+ years)</option>
+                                    <option value="executive">Executive Level</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Additional Details -->
+                    <div class="card mb-4">
+                        <div class="card-header">
+                            <h3 class="card-title">Additional Details</h3>
+                        </div>
+                        <div class="card-body">
+                            <div class="form-row">
+                                <div class="form-group col-6">
+                                    <label class="form-label" for="workType">Work Type</label>
+                                    <select id="workType" class="form-control form-select">
+                                        <option value="remote">Remote</option>
+                                        <option value="hybrid" selected>Hybrid</option>
+                                        <option value="onsite">On-site</option>
+                                    </select>
+                                </div>
+                                <div class="form-group col-6">
+                                    <label class="form-label" for="jobType">Job Type</label>
+                                    <select id="jobType" class="form-control form-select">
+                                        <option value="full-time" selected>Full-time</option>
+                                        <option value="part-time">Part-time</option>
+                                        <option value="contract">Contract</option>
+                                        <option value="freelance">Freelance</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label class="form-label" for="benefits">Benefits & Perks</label>
+                                <textarea id="benefits" class="form-control" rows="3" 
+                                          placeholder="List benefits and perks...">Health insurance, 401(k) matching, flexible work hours, professional development budget</textarea>
+                            </div>
+
+                            <div class="form-group">
+                                <label class="form-label" for="careerPath">Career Growth Path</label>
+                                <textarea id="careerPath" class="form-control" rows="3" 
+                                          placeholder="Describe potential career advancement...">Full Stack Developer → Senior Developer → Tech Lead → Engineering Manager</textarea>
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group col-6">
+                                    <label class="form-label" for="status">Status</label>
+                                    <select id="status" class="form-control form-select">
+                                        <option value="draft">Draft</option>
+                                        <option value="active" selected>Active</option>
+                                        <option value="inactive">Inactive</option>
+                                    </select>
+                                </div>
+                                <div class="form-group col-6">
+                                    <label class="form-label" for="featured">Featured Career</label>
+                                    <select id="featured" class="form-control form-select">
+                                        <option value="no" selected>No</option>
+                                        <option value="yes">Yes</option>
+                                    </select>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Form Actions -->
+                    <div class="card">
+                        <div class="card-body">
+                            <div class="d-flex justify-content-end gap-3">
+                                <a href="careers.html" class="btn btn-secondary">
+                                    <i class="fas fa-times"></i> Cancel
+                                </a>
+                                <button type="button" class="btn btn-outline-primary">
+                                    <i class="fas fa-save"></i> Save as Draft
+                                </button>
+                                <button type="submit" class="btn btn-success">
+                                    <i class="fas fa-check"></i> Save & Publish
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </main>
+    </div>
+
+    <script src="js/admin-dashboard.js"></script>
+    <script>
+        // Skills management
+        function addSkill() {
+            const input = document.getElementById('skillInput');
+            const skillsList = document.getElementById('skillsList');
+            const skill = input.value.trim();
+            
+            if (skill) {
+                const skillBadge = document.createElement('span');
+                skillBadge.className = 'badge badge-primary';
+                skillBadge.style.cssText = 'padding: 0.5rem 0.75rem; font-size: 0.875rem;';
+                skillBadge.innerHTML = `${skill} <button type="button" class="btn-close" onclick="removeSkill(this)">×</button>`;
+                skillsList.appendChild(skillBadge);
+                input.value = '';
+            }
+        }
+
+        function removeSkill(button) {
+            button.parentElement.remove();
+        }
+
+        // Add skill on Enter key
+        document.getElementById('skillInput').addEventListener('keypress', function(e) {
+            if (e.key === 'Enter') {
+                e.preventDefault();
+                addSkill();
+            }
+        });
+
+        // Form submission
+        document.querySelector('form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            window.dashboard.showToast('Career saved successfully!', 'success');
+            setTimeout(() => {
+                window.location.href = 'careers.html';
+            }, 1500);
+        });
+
+        // Close button styling
+        const style = document.createElement('style');
+        style.textContent = `
+            .btn-close {
+                background: none;
+                border: none;
+                color: white;
+                margin-left: 0.5rem;
+                cursor: pointer;
+                padding: 0;
+                font-size: 1rem;
+                font-weight: bold;
+            }
+            .btn-close:hover {
+                opacity: 0.7;
+            }
+        `;
+        document.head.appendChild(style);
+    </script>
+</body>
+</html>

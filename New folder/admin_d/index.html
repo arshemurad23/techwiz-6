@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Admin Dashboard - Home</title>
+        <link rel="stylesheet"
+            href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
+        <link rel="stylesheet" href="css/admin-dashboard.css">
+        <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    </head>
+    <body>
+        <div class="admin-container">
+
+            <!-- Mobile Menu Toggle -->
+<button class="sidebar-toggle" aria-label="Toggle Menu">
+  ☰
+</button>
+
+            <!-- Sidebar -->
+            <div class="sidebar" id="sidebar">
+                <button class="sidebar-toggle" id="sidebarToggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+
+                <div class="sidebar-header">
+                    <h2><i class="fas fa-shield-alt"></i> Admin Panel</h2>
+                    <p>Management System</p>
+                </div>
+
+                <nav class="nav-menu">
+                    <!-- Dashboard -->
+                    <div class="nav-item">
+                        <a href="index.html" class="nav-link active">
+                            <i class="fas fa-home"></i>
+                            <span>Dashboard</span>
+                        </a>
+                    </div>
+
+                    <!-- Users Dropdown -->
+                    <div class="nav-item dropdown">
+                        <a href="#" class="nav-link dropdown-toggle">
+                            <i class="fas fa-users"></i>
+                            <span>Users</span>
+                        </a>
+                        <div class="dropdown-menu">
+                            <a href="users.html" class="dropdown-item">User
+                                List</a>
+                            <a href="user-detail.html"
+                                class="dropdown-item">User Detail</a>
+                        </div>
+                    </div>
+
+                    <!-- Careers Dropdown -->
+                    <div class="nav-item dropdown">
+                        <a href="#" class="nav-link dropdown-toggle">
+                            <i class="fas fa-briefcase"></i>
+                            <span>Careers</span>
+                        </a>
+                        <div class="dropdown-menu">
+                            <a href="careers.html" class="dropdown-item">Career
+                                List</a>
+                            <a href="career-form.html"
+                                class="dropdown-item">Add/Edit Career</a>
+                        </div>
+                    </div>
+
+                    <!-- Quizzes Dropdown -->
+                    <div class="nav-item dropdown">
+                        <a href="#" class="nav-link dropdown-toggle">
+                            <i class="fas fa-question-circle"></i>
+                            <span>Quizzes</span>
+                        </a>
+                        <div class="dropdown-menu">
+                            <a href="quizzes.html"
+                                class="dropdown-item">Question List</a>
+                            <a href="quiz-form.html"
+                                class="dropdown-item">Add/Edit Question</a>
+                            <a href="quiz-attempts.html"
+                                class="dropdown-item">Quiz Attempts</a>
+                        </div>
+                    </div>
+
+                    <!-- Multimedia Dropdown -->
+                    <div class="nav-item dropdown">
+                        <a href="#" class="nav-link dropdown-toggle">
+                            <i class="fas fa-play-circle"></i>
+                            <span>Multimedia</span>
+                        </a>
+                        <div class="dropdown-menu">
+                            <a href="multimedia.html"
+                                class="dropdown-item">Media List</a>
+                            <a href="multimedia-form.html"
+                                class="dropdown-item">Add/Edit Media</a>
+                        </div>
+                    </div>
+
+                    <!-- Success Stories Dropdown -->
+                    <div class="nav-item dropdown">
+                        <a href="#" class="nav-link dropdown-toggle">
+                            <i class="fas fa-star"></i>
+                            <span>Success Stories</span>
+                        </a>
+                        <div class="dropdown-menu">
+                            <a href="success-stories.html"
+                                class="dropdown-item">Story List</a>
+                            <a href="success-story-form.html"
+                                class="dropdown-item">Add Story</a>
+                        </div>
+                    </div>
+
+                    <!-- Resources Dropdown -->
+                    <div class="nav-item dropdown">
+                        <a href="#" class="nav-link dropdown-toggle">
+                            <i class="fas fa-folder-open"></i>
+                            <span>Resources</span>
+                        </a>
+                        <div class="dropdown-menu">
+                            <a href="resources.html"
+                                class="dropdown-item">Resource List</a>
+                            <a href="resource-form.html"
+                                class="dropdown-item">Add/Edit Resource</a>
+                        </div>
+                    </div>
+
+                    <!-- Feedback Dropdown -->
+                    <div class="nav-item dropdown">
+                        <a href="#" class="nav-link dropdown-toggle">
+                            <i class="fas fa-comments"></i>
+                            <span>Feedback</span>
+                        </a>
+                        <div class="dropdown-menu">
+                            <a href="feedback.html"
+                                class="dropdown-item">Feedback List</a>
+                            <a href="feedback-detail.html"
+                                class="dropdown-item">Feedback Detail</a>
+                            <a href="feedback-analytics.html"
+                                class="dropdown-item">Analytics</a>
+                        </div>
+                    </div>
+
+                    <!-- Reports -->
+                    <div class="nav-item">
+                        <a href="reports.html" class="nav-link">
+                            <i class="fas fa-chart-line"></i>
+                            <span>Reports & Exports</span>
+                        </a>
+                    </div>
+
+                    <!-- Profile -->
+                    <div class="nav-item">
+                        <a href="profile.html" class="nav-link">
+                            <i class="fas fa-user-cog"></i>
+                            <span>Admin Profile</span>
+                        </a>
+                    </div>
+
+                    <!-- Settings -->
+                    <div class="nav-item">
+                        <a href="settings.html" class="nav-link">
+                            <i class="fas fa-cogs"></i>
+                            <span>Settings</span>
+                        </a>
+                    </div>
+
+                    <!-- Logout -->
+                    <div class="nav-item">
+                        <a href="#" class="nav-link" id="logoutBtn">
+                            <i class="fas fa-sign-out-alt"></i>
+                            <span>Logout</span>
+                        </a>
+                    </div>
+                </nav>
+            </div>
+
+            <!-- Main Content -->
+            <main class="main-content">
+                <header class="page-header">
+                    <h1 class="page-title">Dashboard</h1>
+                    <p class="page-subtitle">Welcome back! Here's what's
+                        happening with your admin panel today.</p>
+                </header>
+
+                <div class="page-content">
+                    <!-- Stats Cards -->
+                    <div class="stat-grid">
+                        <div class="stat-card">
+                            <div class="stat-icon primary">
+                                <i class="fas fa-users"></i>
+                            </div>
+                            <div class="stat-content">
+                                <h3>2,847</h3>
+                                <p>Total Users</p>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon success">
+                                <i class="fas fa-briefcase"></i>
+                            </div>
+                            <div class="stat-content">
+                                <h3>156</h3>
+                                <p>Total Careers</p>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon info">
+                                <i class="fas fa-question-circle"></i>
+                            </div>
+                            <div class="stat-content">
+                                <h3>5,423</h3>
+                                <p>Quiz Attempts</p>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon warning">
+                                <i class="fas fa-comment-dots"></i>
+                            </div>
+                            <div class="stat-content">
+                                <h3>89</h3>
+                                <p>Total Feedback</p>
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <!-- Recent Activity Table -->
+                    <div class="card">
+                        <div class="card-header">
+                            <h3 class="card-title">Recent Registrations</h3>
+                            <p class="card-subtitle">Latest actions and events
+                                in the system</p>
+                        </div>
+                        <div class="table-container">
+                            <table class="table">
+                                <thead>
+                                    <tr>
+                                        <th class="sortable">Date</th>
+                                        <th class="sortable">Activity Type</th>
+                                        <th>Description</th>
+                                        <th>Actions</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>2024-01-15</td>
+                                        <td><span
+                                                class="badge badge-success">User
+                                                Registration</span></td>
+                                        <td>New user Sarah Johnson registered
+                                            with email sarah.j@email.com</td>
+                                        <td>
+                                            <button
+                                                class="btn btn-sm btn-outline-primary">
+                                                <i class="fas fa-eye"></i> View
+                                                Details
+                                            </button>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>2024-01-15</td>
+                                        <td><span class="badge badge-info">Quiz
+                                                Completed</span></td>
+                                        <td>User completed
+                                            "Software Development" quiz with 85%
+                                            score</td>
+                                        <td>
+                                            <button
+                                                class="btn btn-sm btn-outline-primary">
+                                                <i class="fas fa-eye"></i> View
+                                                Details
+                                            </button>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>2024-01-14</td>
+                                        <td><span
+                                                class="badge badge-warning">Feedback
+                                                Submitted</span></td>
+                                        <td>User submitted feedback about mobile
+                                            app performance</td>
+                                        <td>
+                                            <button
+                                                class="btn btn-sm btn-outline-primary">
+                                                <i class="fas fa-eye"></i> View
+                                                Details
+                                            </button>
+                                        </td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </main>
+        </div>
+
+        <script src="js/admin-dashboard.js"></script>
+        <script>
+        // Initialize charts when page loads
+        document.addEventListener('DOMContentLoaded', function() {
+            const sampleData = window.dashboard.generateSampleData();
+            
+            // User Registrations Line Chart
+            const userCtx = document.getElementById('userRegistrationsChart').getContext('2d');
+            new Chart(userCtx, {
+                type: 'line',
+                data: {
+                    labels: sampleData.userRegistrations.labels,
+                    datasets: [{
+                        label: 'User Registrations',
+                        data: sampleData.userRegistrations.data,
+                        borderColor: '#16A34A',
+                        backgroundColor: 'rgba(22, 163, 74, 0.1)',
+                        tension: 0.4,
+                        fill: true
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: {
+                        legend: {
+                            display: false
+                        }
+                    },
+                    scales: {
+                        y: {
+                            beginAtZero: true,
+                            grid: {
+                                color: '#F3F4F6'
+                            }
+                        },
+                        x: {
+                            grid: {
+                                display: false
+                            }
+                        }
+                    }
+                }
+            });
+
+            // Career Popularity Doughnut Chart
+            const careerCtx = document.getElementById('careerPopularityChart').getContext('2d');
+            new Chart(careerCtx, {
+                type: 'doughnut',
+                data: {
+                    labels: sampleData.careerPopularity.labels,
+                    datasets: [{
+                        data: sampleData.careerPopularity.data,
+                        backgroundColor: [
+                            '#16A34A',
+                            '#22C55E',
+                            '#BBF7D0',
+                            '#15803D',
+                            '#166534'
+                        ]
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: {
+                        legend: {
+                            position: 'bottom'
+                        }
+                    }
+                }
+            });
+        });
+    </script>
+
+<script>
+    document.addEventListener("DOMContentLoaded", function () {
+        const dropdownToggles = document.querySelectorAll('.dropdown-toggle');
+
+        dropdownToggles.forEach(toggle => {
+            toggle.addEventListener('click', function (e) {
+                e.preventDefault();
+                const parent = this.closest('.nav-item');
+                parent.classList.toggle('open');
+            });
+        });
+    });
+</script>
+
+
+<script>
+  const sidebar = document.querySelector('.sidebar');
+  const toggleBtn = document.querySelector('.sidebar-toggle');
+
+  toggleBtn.addEventListener('click', () => {
+    // Toggle class on sidebar for mobile screens
+    if (window.innerWidth <= 768) {
+      sidebar.classList.toggle('open');
+    } else {
+      // Toggle collapsed class on larger screens
+      sidebar.classList.toggle('collapsed');
+    }
+  });
+
+  // Optional: Close sidebar on window resize if it's open on mobile
+  window.addEventListener('resize', () => {
+    if (window.innerWidth > 768) {
+      sidebar.classList.remove('open');
+    }
+  });
+</script>
+
+
+
+    </body>
+</html>

@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard - User Detail</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/admin-dashboard.css">
+</head>
+<body>
+    <div class="admin-container">
+        <!-- Sidebar -->
+        <nav class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <div class="sidebar-logo">
+                    <i class="fas fa-tachometer-alt"></i>
+                    <span class="sidebar-title">Admin Panel</span>
+                </div>
+                <button class="sidebar-toggle" id="sidebar-toggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+            <div class="sidebar-nav">
+                <div class="nav-item">
+                    <a href="index.html" class="nav-link">
+                        <i class="fas fa-home"></i>
+                        <span class="nav-text">Dashboard</span>
+                    </a>
+                </div>
+                <div class="nav-item">
+                    <a href="users.html" class="nav-link active">
+                        <i class="fas fa-users"></i>
+                        <span class="nav-text">Users</span>
+                    </a>
+                    <div class="nav-submenu">
+                        <a href="users.html" class="nav-link">
+                            <i class="fas fa-list"></i>
+                            <span class="nav-text">User List</span>
+                        </a>
+                        <a href="user-detail.html" class="nav-link active">
+                            <i class="fas fa-user"></i>
+                            <span class="nav-text">User Detail</span>
+                        </a>
+                    </div>
+                </div>
+                <div class="nav-item">
+                    <a href="careers.html" class="nav-link">
+                        <i class="fas fa-briefcase"></i>
+                        <span class="nav-text">Careers</span>
+                    </a>
+                    <div class="nav-submenu">
+                        <a href="careers.html" class="nav-link">
+                            <i class="fas fa-list"></i>
+                            <span class="nav-text">Career List</span>
+                        </a>
+                        <a href="career-form.html" class="nav-link">
+                            <i class="fas fa-plus"></i>
+                            <span class="nav-text">Add/Edit Career</span>
+                        </a>
+                    </div>
+                </div>
+                <div class="nav-item">
+                    <a href="quizzes.html" class="nav-link">
+                        <i class="fas fa-question-circle"></i>
+                        <span class="nav-text">Quizzes</span>
+                    </a>
+                    <div class="nav-submenu">
+                        <a href="quizzes.html" class="nav-link">
+                            <i class="fas fa-list"></i>
+                            <span class="nav-text">Question List</span>
+                        </a>
+                        <a href="quiz-form.html" class="nav-link">
+                            <i class="fas fa-plus"></i>
+                            <span class="nav-text">Add/Edit Question</span>
+                        </a>
+                        <a href="quiz-attempts.html" class="nav-link">
+                            <i class="fas fa-chart-bar"></i>
+                            <span class="nav-text">Quiz Attempts</span>
+                        </a>
+                    </div>
+                </div>
+                <div class="nav-item">
+                    <a href="multimedia.html" class="nav-link">
+                        <i class="fas fa-play-circle"></i>
+                        <span class="nav-text">Multimedia</span>
+                    </a>
+                    <div class="nav-submenu">
+                        <a href="multimedia.html" class="nav-link">
+                            <i class="fas fa-list"></i>
+                            <span class="nav-text">Media List</span>
+                        </a>
+                        <a href="multimedia-form.html" class="nav-link">
+                            <i class="fas fa-plus"></i>
+                            <span class="nav-text">Add/Edit Media</span>
+                        </a>
+                    </div>
+                </div>
+                <div class="nav-item">
+                    <a href="success-stories.html" class="nav-link">
+                        <i class="fas fa-star"></i>
+                        <span class="nav-text">Success Stories</span>
+                    </a>
+                    <div class="nav-submenu">
+                        <a href="success-stories.html" class="nav-link">
+                            <i class="fas fa-list"></i>
+                            <span class="nav-text">Story List</span>
+                        </a>
+                        <a href="success-story-form.html" class="nav-link">
+                            <i class="fas fa-plus"></i>
+                            <span class="nav-text">Add Story</span>
+                        </a>
+                    </div>
+                </div>
+                <div class="nav-item">
+                    <a href="resources.html" class="nav-link">
+                        <i class="fas fa-folder-open"></i>
+                        <span class="nav-text">Resources</span>
+                    </a>
+                    <div class="nav-submenu">
+                        <a href="resources.html" class="nav-link">
+                            <i class="fas fa-list"></i>
+                            <span class="nav-text">Resource List</span>
+                        </a>
+                        <a href="resource-form.html" class="nav-link">
+                            <i class="fas fa-plus"></i>
+                            <span class="nav-text">Add/Edit Resource</span>
+                        </a>
+                    </div>
+                </div>
+                <div class="nav-item">
+                    <a href="feedback.html" class="nav-link">
+                        <i class="fas fa-comments"></i>
+                        <span class="nav-text">Feedback</span>
+                    </a>
+                    <div class="nav-submenu">
+                        <a href="feedback.html" class="nav-link">
+                            <i class="fas fa-list"></i>
+                            <span class="nav-text">Feedback List</span>
+                        </a>
+                        <a href="feedback-detail.html" class="nav-link">
+                            <i class="fas fa-eye"></i>
+                            <span class="nav-text">Feedback Detail</span>
+                        </a>
+                        <a href="feedback-analytics.html" class="nav-link">
+                            <i class="fas fa-chart-pie"></i>
+                            <span class="nav-text">Analytics</span>
+                        </a>
+                    </div>
+                </div>
+                <div class="nav-item">
+                    <a href="reports.html" class="nav-link">
+                        <i class="fas fa-chart-line"></i>
+                        <span class="nav-text">Reports & Exports</span>
+                    </a>
+                </div>
+                <div class="nav-item">
+                    <a href="profile.html" class="nav-link">
+                        <i class="fas fa-user-cog"></i>
+                        <span class="nav-text">Admin Profile</span>
+                    </a>
+                </div>
+                <div class="nav-item">
+                    <a href="settings.html" class="nav-link">
+                        <i class="fas fa-cogs"></i>
+                        <span class="nav-text">Settings</span>
+                    </a>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <header class="page-header">
+                <div class="d-flex justify-content-between align-items-center">
+                    <div>
+                        <h1 class="page-title">User Detail</h1>
+                        <p class="page-subtitle">Detailed view of user profile and activity</p>
+                    </div>
+                    <a href="users.html" class="btn btn-secondary">
+                        <i class="fas fa-arrow-left"></i> Back to Users
+                    </a>
+                </div>
+            </header>
+
+            <div class="page-content">
+                <!-- User Profile Card -->
+                <div class="row">
+                    <div class="col-4">
+                        <div class="card">
+                            <div class="card-body text-center">
+                                <div class="stat-icon primary mb-3" style="width: 5rem; height: 5rem; font-size: 2.5rem; margin: 0 auto;">
+                                    <i class="fas fa-user"></i>
+                                </div>
+                                <h3 class="mb-2">Sarah Johnson</h3>
+                                <p class="text-muted mb-3">sarah.johnson@email.com</p>
+                                <span class="badge badge-success mb-3">Active Student</span>
+                                <div class="d-flex gap-2 justify-content-center">
+                                    <button class="btn btn-primary">
+                                        <i class="fas fa-envelope"></i> Send Message
+                                    </button>
+                                    <button class="btn btn-secondary">
+                                        <i class="fas fa-ban"></i> Block User
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-8">
+                        <div class="card">
+                            <div class="card-header">
+                                <h3 class="card-title">Profile Information</h3>
+                            </div>
+                            <div class="card-body">
+                                <div class="row mb-3">
+                                    <div class="col-4"><strong>Full Name:</strong></div>
+                                    <div class="col-8">Sarah Johnson</div>
+                                </div>
+                                <div class="row mb-3">
+                                    <div class="col-4"><strong>Email:</strong></div>
+                                    <div class="col-8">sarah.johnson@email.com</div>
+                                </div>
+                                <div class="row mb-3">
+                                    <div class="col-4"><strong>User ID:</strong></div>
+                                    <div class="col-8">USR001</div>
+                                </div>
+                                <div class="row mb-3">
+                                    <div class="col-4"><strong>Role:</strong></div>
+                                    <div class="col-8"><span class="badge badge-info">Student</span></div>
+                                </div>
+                                <div class="row mb-3">
+                                    <div class="col-4"><strong>Education:</strong></div>
+                                    <div class="col-8">Computer Science, University of California</div>
+                                </div>
+                                <div class="row mb-3">
+                                    <div class="col-4"><strong>Skills:</strong></div>
+                                    <div class="col-8">
+                                        <span class="badge badge-primary me-1">JavaScript</span>
+                                        <span class="badge badge-primary me-1">Python</span>
+                                        <span class="badge badge-primary me-1">React</span>
+                                        <span class="badge badge-primary">Machine Learning</span>
+                                    </div>
+                                </div>
+                                <div class="row mb-3">
+                                    <div class="col-4"><strong>Interests:</strong></div>
+                                    <div class="col-8">Software Development, AI/ML, Data Science</div>
+                                </div>
+                                <div class="row mb-3">
+                                    <div class="col-4"><strong>Resume:</strong></div>
+                                    <div class="col-8">
+                                        <a href="#" class="btn btn-sm btn-outline-primary">
+                                            <i class="fas fa-download"></i> Download Resume
+                                        </a>
+                                    </div>
+                                </div>
+                                <div class="row mb-3">
+                                    <div class="col-4"><strong>Joined Date:</strong></div>
+                                    <div class="col-8">January 15, 2024</div>
+                                </div>
+                                <div class="row">
+                                    <div class="col-4"><strong>Last Active:</strong></div>
+                                    <div class="col-8">2 hours ago</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Quiz History -->
+                <div class="card mb-4">
+                    <div class="card-header">
+                        <h3 class="card-title">Quiz History</h3>
+                        <p class="card-subtitle">Recent quiz attempts and scores</p>
+                    </div>
+                    <div class="table-container">
+                        <table class="table">
+                            <thead>
+                                <tr>
+                                    <th>Quiz Name</th>
+                                    <th>Category</th>
+                                    <th>Score</th>
+                                    <th>Suggested Career</th>
+                                    <th>Date</th>
+                                    <th>Actions</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Software Development Career Assessment</td>
+                                    <td><span class="badge badge-info">Technology</span></td>
+                                    <td><span class="badge badge-success">85%</span></td>
+                                    <td>Full Stack Developer</td>
+                                    <td>Jan 14, 2024</td>
+                                    <td>
+                                        <button class="btn btn-sm btn-outline-primary">
+                                            <i class="fas fa-eye"></i> View Details
+                                        </button>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>Data Science Aptitude Test</td>
+                                    <td><span class="badge badge-primary">Data Science</span></td>
+                                    <td><span class="badge badge-success">92%</span></td>
+                                    <td>Data Scientist</td>
+                                    <td>Jan 12, 2024</td>
+                                    <td>
+                                        <button class="btn btn-sm btn-outline-primary">
+                                            <i class="fas fa-eye"></i> View Details
+                                        </button>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>UX/UI Design Evaluation</td>
+                                    <td><span class="badge badge-warning">Design</span></td>
+                                    <td><span class="badge badge-warning">68%</span></td>
+                                    <td>Junior UX Designer</td>
+                                    <td>Jan 10, 2024</td>
+                                    <td>
+                                        <button class="btn btn-sm btn-outline-primary">
+                                            <i class="fas fa-eye"></i> View Details
+                                        </button>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- Bookmarked Careers -->
+                <div class="card">
+                    <div class="card-header">
+                        <h3 class="card-title">Bookmarked Careers</h3>
+                        <p class="card-subtitle">Career paths saved by the user</p>
+                    </div>
+                    <div class="card-body">
+                        <div class="row">
+                            <div class="col-4">
+                                <div class="card" style="border: 1px solid var(--color-border);">
+                                    <div class="card-body">
+                                        <div class="d-flex align-items-center mb-2">
+                                            <div class="stat-icon success me-3" style="width: 2.5rem; height: 2.5rem;">
+                                                <i class="fas fa-code"></i>
+                                            </div>
+                                            <div>
+                                                <h5 class="mb-0">Full Stack Developer</h5>
+                                                <small class="text-muted">Technology</small>
+                                            </div>
+                                        </div>
+                                        <p class="text-muted mb-2">$75,000 - $120,000</p>
+                                        <div class="d-flex gap-2">
+                                            <button class="btn btn-sm btn-outline-primary">
+                                                <i class="fas fa-eye"></i> View
+                                            </button>
+                                            <button class="btn btn-sm btn-outline-danger">
+                                                <i class="fas fa-bookmark"></i> Remove
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-4">
+                                <div class="card" style="border: 1px solid var(--color-border);">
+                                    <div class="card-body">
+                                        <div class="d-flex align-items-center mb-2">
+                                            <div class="stat-icon info me-3" style="width: 2.5rem; height: 2.5rem;">
+                                                <i class="fas fa-chart-bar"></i>
+                                            </div>
+                                            <div>
+                                                <h5 class="mb-0">Data Scientist</h5>
+                                                <small class="text-muted">Data Science</small>
+                                            </div>
+                                        </div>
+                                        <p class="text-muted mb-2">$85,000 - $150,000</p>
+                                        <div class="d-flex gap-2">
+                                            <button class="btn btn-sm btn-outline-primary">
+                                                <i class="fas fa-eye"></i> View
+                                            </button>
+                                            <button class="btn btn-sm btn-outline-danger">
+                                                <i class="fas fa-bookmark"></i> Remove
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-4">
+                                <div class="card" style="border: 1px solid var(--color-border);">
+                                    <div class="card-body">
+                                        <div class="d-flex align-items-center mb-2">
+                                            <div class="stat-icon warning me-3" style="width: 2.5rem; height: 2.5rem;">
+                                                <i class="fas fa-palette"></i>
+                                            </div>
+                                            <div>
+                                                <h5 class="mb-0">UX Designer</h5>
+                                                <small class="text-muted">Design</small>
+                                            </div>
+                                        </div>
+                                        <p class="text-muted mb-2">$65,000 - $110,000</p>
+                                        <div class="d-flex gap-2">
+                                            <button class="btn btn-sm btn-outline-primary">
+                                                <i class="fas fa-eye"></i> View
+                                            </button>
+                                            <button class="btn btn-sm btn-outline-danger">
+                                                <i class="fas fa-bookmark"></i> Remove
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="js/admin-dashboard.js"></script>
+</body>
+</html>

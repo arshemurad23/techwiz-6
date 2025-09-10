@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard - Reports & Exports</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/admin-dashboard.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <div class="admin-container">
+        <!-- Sidebar -->
+        <nav class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <div class="sidebar-logo">
+                    <i class="fas fa-tachometer-alt"></i>
+                    <span class="sidebar-title">Admin Panel</span>
+                </div>
+                <button class="sidebar-toggle" id="sidebar-toggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+            <div class="sidebar-nav">
+                <div class="nav-item">
+                    <a href="index.html" class="nav-link">
+                        <i class="fas fa-home"></i>
+                        <span class="nav-text">Dashboard</span>
+                    </a>
+                </div>
+                <div class="nav-item">
+                    <a href="users.html" class="nav-link">
+                        <i class="fas fa-users"></i>
+                        <span class="nav-text">Users</span>
+                    </a>
+                </div>
+                <div class="nav-item">
+                    <a href="careers.html" class="nav-link">
+                        <i class="fas fa-briefcase"></i>
+                        <span class="nav-text">Careers</span>
+                    </a>
+                </div>
+                <div class="nav-item">
+                    <a href="quizzes.html" class="nav-link">
+                        <i class="fas fa-question-circle"></i>
+                        <span class="nav-text">Quizzes</span>
+                    </a>
+                </div>
+                <div class="nav-item">
+                    <a href="multimedia.html" class="nav-link">
+                        <i class="fas fa-play-circle"></i>
+                        <span class="nav-text">Multimedia</span>
+                    </a>
+                </div>
+                <div class="nav-item">
+                    <a href="success-stories.html" class="nav-link">
+                        <i class="fas fa-star"></i>
+                        <span class="nav-text">Success Stories</span>
+                    </a>
+                </div>
+                <div class="nav-item">
+                    <a href="resources.html" class="nav-link">
+                        <i class="fas fa-folder-open"></i>
+                        <span class="nav-text">Resources</span>
+                    </a>
+                </div>
+                <div class="nav-item">
+                    <a href="feedback.html" class="nav-link">
+                        <i class="fas fa-comments"></i>
+                        <span class="nav-text">Feedback</span>
+                    </a>
+                </div>
+                <div class="nav-item">
+                    <a href="reports.html" class="nav-link active">
+                        <i class="fas fa-chart-line"></i>
+                        <span class="nav-text">Reports & Exports</span>
+                    </a>
+                </div>
+                <div class="nav-item">
+                    <a href="profile.html" class="nav-link">
+                        <i class="fas fa-user-cog"></i>
+                        <span class="nav-text">Admin Profile</span>
+                    </a>
+                </div>
+                <div class="nav-item">
+                    <a href="settings.html" class="nav-link">
+                        <i class="fas fa-cogs"></i>
+                        <span class="nav-text">Settings</span>
+                    </a>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <header class="page-header">
+                <h1 class="page-title">Reports & Exports</h1>
+                <p class="page-subtitle">Analytics, reports, and data export options</p>
+            </header>
+
+            <div class="page-content">
+                <!-- Export Section -->
+                <div class="card mb-4">
+                    <div class="card-header">
+                        <h3 class="card-title">Data Export</h3>
+                        <p class="card-subtitle">Export your data in various formats</p>
+                    </div>
+                    <div class="card-body">
+                        <div class="row">
+                            <div class="col-4">
+                                <div class="card" style="border: 1px solid var(--color-border); background: var(--color-border-light);">
+                                    <div class="card-body text-center">
+                                        <div class="stat-icon primary mb-3" style="width: 3rem; height: 3rem; margin: 0 auto;">
+                                            <i class="fas fa-users"></i>
+                                        </div>
+                                        <h5>User List Export</h5>
+                                        <p class="text-muted">Export all user data</p>
+                                        <div class="btn-group d-flex gap-2">
+                                            <button class="btn btn-outline-primary btn-sm">
+                                                <i class="fas fa-file-csv"></i> CSV
+                                            </button>
+                                            <button class="btn btn-outline-danger btn-sm">
+                                                <i class="fas fa-file-pdf"></i> PDF
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-4">
+                                <div class="card" style="border: 1px solid var(--color-border); background: var(--color-border-light);">
+                                    <div class="card-body text-center">
+                                        <div class="stat-icon success mb-3" style="width: 3rem; height: 3rem; margin: 0 auto;">
+                                            <i class="fas fa-question-circle"></i>
+                                        </div>
+                                        <h5>Quiz Results Export</h5>
+                                        <p class="text-muted">Export quiz attempt data</p>
+                                        <div class="btn-group d-flex gap-2">
+                                            <button class="btn btn-outline-primary btn-sm">
+                                                <i class="fas fa-file-csv"></i> CSV
+                                            </button>
+                                            <button class="btn btn-outline-danger btn-sm">
+                                                <i class="fas fa-file-pdf"></i> PDF
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-4">
+                                <div class="card" style="border: 1px solid var(--color-border); background: var(--color-border-light);">
+                                    <div class="card-body text-center">
+                                        <div class="stat-icon warning mb-3" style="width: 3rem; height: 3rem; margin: 0 auto;">
+                                            <i class="fas fa-comments"></i>
+                                        </div>
+                                        <h5>Feedback Export</h5>
+                                        <p class="text-muted">Export user feedback</p>
+                                        <div class="btn-group d-flex gap-2">
+                                            <button class="btn btn-outline-primary btn-sm">
+                                                <i class="fas fa-file-csv"></i> CSV
+                                            </button>
+                                            <button class="btn btn-outline-danger btn-sm">
+                                                <i class="fas fa-file-pdf"></i> PDF
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Charts Section -->
+                <div class="row mb-4">
+                    <div class="col-6">
+                        <div class="card">
+                            <div class="card-header">
+                                <h3 class="card-title">Active Users Chart</h3>
+                                <p class="card-subtitle">Daily active users over the last 30 days</p>
+                            </div>
+                            <div class="card-body">
+                                <div class="chart-container" style="height: 300px;">
+                                    <canvas id="activeUsersChart"></canvas>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-6">
+                        <div class="card">
+                            <div class="card-header">
+                                <h3 class="card-title">Career Popularity</h3>
+                                <p class="card-subtitle">Most viewed career paths</p>
+                            </div>
+                            <div class="card-body">
+                                <div class="chart-container" style="height: 300px;">
+                                    <canvas id="careerPopChart"></canvas>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="row">
+                    <div class="col-8">
+                        <div class="card">
+                            <div class="card-header">
+                                <h3 class="card-title">Quiz Question Performance</h3>
+                                <p class="card-subtitle">Most attempted quiz questions</p>
+                            </div>
+                            <div class="card-body">
+                                <div class="chart-container" style="height: 350px;">
+                                    <canvas id="quizPerformanceChart"></canvas>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-4">
+                        <div class="card">
+                            <div class="card-header">
+                                <h3 class="card-title">Media Downloads</h3>
+                                <p class="card-subtitle">Document & media statistics</p>
+                            </div>
+                            <div class="card-body">
+                                <div class="chart-container" style="height: 350px;">
+                                    <canvas id="mediaDownloadsChart"></canvas>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Summary Stats -->
+                <div class="card mt-4">
+                    <div class="card-header">
+                        <h3 class="card-title">Platform Statistics Summary</h3>
+                        <p class="card-subtitle">Overall platform performance metrics</p>
+                    </div>
+                    <div class="card-body">
+                        <div class="row">
+                            <div class="col-3">
+                                <div class="text-center">
+                                    <h4 class="text-primary">2,847</h4>
+                                    <p class="text-muted">Total Users</p>
+                                </div>
+                            </div>
+                            <div class="col-3">
+                                <div class="text-center">
+                                    <h4 class="text-success">5,423</h4>
+                                    <p class="text-muted">Quiz Attempts</p>
+                                </div>
+                            </div>
+                            <div class="col-3">
+                                <div class="text-center">
+                                    <h4 class="text-info">156</h4>
+                                    <p class="text-muted">Career Paths</p>
+                                </div>
+                            </div>
+                            <div class="col-3">
+                                <div class="text-center">
+                                    <h4 class="text-warning">89</h4>
+                                    <p class="text-muted">Feedback Items</p>
+                                </div>
+                            </div>
+                        </div>
+                        <hr>
+                        <div class="row">
+                            <div class="col-3">
+                                <div class="text-center">
+                                    <h4 class="text-primary">1,234</h4>
+                                    <p class="text-muted">Media Views</p>
+                                </div>
+                            </div>
+                            <div class="col-3">
+                                <div class="text-center">
+                                    <h4 class="text-success">456</h4>
+                                    <p class="text-muted">Downloads</p>
+                                </div>
+                            </div>
+                            <div class="col-3">
+                                <div class="text-center">
+                                    <h4 class="text-info">78%</h4>
+                                    <p class="text-muted">User Satisfaction</p>
+                                </div>
+                            </div>
+                            <div class="col-3">
+                                <div class="text-center">
+                                    <h4 class="text-warning">92%</h4>
+                                    <p class="text-muted">Platform Uptime</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="js/admin-dashboard.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Active Users Chart
+            const activeUsersCtx = document.getElementById('activeUsersChart').getContext('2d');
+            new Chart(activeUsersCtx, {
+                type: 'line',
+                data: {
+                    labels: ['Week 1', 'Week 2', 'Week 3', 'Week 4'],
+                    datasets: [{
+                        label: 'Active Users',
+                        data: [1200, 1400, 1600, 1800],
+                        borderColor: '#16A34A',
+                        backgroundColor: 'rgba(22, 163, 74, 0.1)',
+                        tension: 0.4,
+                        fill: true
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: { legend: { display: false } }
+                }
+            });
+
+            // Career Popularity Chart
+            const careerPopCtx = document.getElementById('careerPopChart').getContext('2d');
+            new Chart(careerPopCtx, {
+                type: 'bar',
+                data: {
+                    labels: ['Software Dev', 'Data Science', 'UX Design', 'Marketing', 'Finance'],
+                    datasets: [{
+                        data: [1200, 980, 756, 654, 432],
+                        backgroundColor: ['#16A34A', '#22C55E', '#BBF7D0', '#15803D', '#166534']
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: { legend: { display: false } }
+                }
+            });
+
+            // Quiz Performance Chart
+            const quizPerfCtx = document.getElementById('quizPerformanceChart').getContext('2d');
+            new Chart(quizPerfCtx, {
+                type: 'bar',
+                data: {
+                    labels: ['Tech Interest', 'Programming Language', 'Design Preference', 'Career Goals', 'Work Style'],
+                    datasets: [{
+                        label: 'Attempts',
+                        data: [1234, 987, 876, 654, 543],
+                        backgroundColor: '#16A34A'
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    indexAxis: 'y'
+                }
+            });
+
+            // Media Downloads Chart
+            const mediaCtx = document.getElementById('mediaDownloadsChart').getContext('2d');
+            new Chart(mediaCtx, {
+                type: 'doughnut',
+                data: {
+                    labels: ['Videos', 'PDFs', 'Podcasts'],
+                    datasets: [{
+                        data: [45, 35, 20],
+                        backgroundColor: ['#16A34A', '#22C55E', '#BBF7D0']
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false
+                }
+            });
+
+            // Export button functionality
+            document.querySelectorAll('.btn-outline-primary, .btn-outline-danger').forEach(btn => {
+                btn.addEventListener('click', function() {
+                    const format = this.textContent.includes('CSV') ? 'CSV' : 'PDF';
+                    const type = this.closest('.card-body').querySelector('h5').textContent;
+                    window.dashboard.showToast(`${type} exported as ${format}`, 'success');
+                });
+            });
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Responsive Registration Form</title>
+  <link rel="stylesheet" href="./user-registration-assets/style.css">
+</head>
+<body>
+  <div class="container">
+    <!-- Title section -->
+    <div class="title">Registration</div>
+    <div class="content">
+      <!-- Registration form -->
+      <form action="#">
+        <div class="user-details">
+          <!-- Full Name -->
+          <div class="input-box">
+            <span class="details">Full Name</span>
+            <input type="text" placeholder="Enter your full name" required>
+          </div>
+          
+          <!-- Email -->
+          <div class="input-box">
+            <span class="details">Email</span>
+            <input type="email" placeholder="Enter your email" required>
+          </div>
+
+          <!-- Password -->
+          <div class="input-box">
+            <span class="details">Password</span>
+            <input type="password" placeholder="Enter your password" required>
+          </div>
+
+          <!-- Confirm Password -->
+          <div class="input-box">
+            <span class="details">Confirm Password</span>
+            <input type="password" placeholder="Confirm your password" required>
+          </div>
+
+          <!-- Role (Dropdown) -->
+          <div class="input-box">
+            <span class="details">Role</span>
+            <select required>
+              <option value="" disabled selected>Select your role</option>
+              <option value="student">Student</option>
+              <option value="graduate">Graduate</option>
+              <option value="professional">Professional</option>
+            </select>
+          </div>
+
+          <!-- Education Level (Dropdown) -->
+          <div class="input-box">
+            <span class="details">Education Level</span>
+            <select required>
+              <option value="" disabled selected>Select your education level</option>
+              <option value="matric">Matric</option>
+              <option value="intermediate">Intermediate</option>
+              <option value="bachelor">Bachelor</option>
+              <option value="master">Master</option>
+              <option value="other">Other</option>
+            </select>
+          </div>
+
+          <!-- Skills / Interests (Textarea) -->
+          <div class="input-box">
+            <span class="details">Skills / Interests</span>
+            <textarea placeholder="Enter your skills or interests" required></textarea>
+          </div>
+
+          <!-- Contact Number -->
+          <div class="input-box">
+            <span class="details">Contact Number</span>
+            <input type="text" placeholder="Enter your contact number" required>
+          </div>
+        </div>
+
+        <!-- Submit Button -->
+        <div class="button">
+          <input type="submit" value="Register">
+        </div>
+      </form>
+    </div>
+  </div>
+</body>
+</html>

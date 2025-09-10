@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard - Quizzes</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/admin-dashboard.css">
+</head>
+<body>
+    <div class="admin-container">
+        <!-- Sidebar -->
+        <nav class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <div class="sidebar-logo">
+                    <i class="fas fa-tachometer-alt"></i>
+                    <span class="sidebar-title">Admin Panel</span>
+                </div>
+                <button class="sidebar-toggle" id="sidebar-toggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+            <div class="sidebar-nav">
+                <div class="nav-item">
+                    <a href="index.html" class="nav-link">
+                        <i class="fas fa-home"></i>
+                        <span class="nav-text">Dashboard</span>
+                    </a>
+                </div>
+                <div class="nav-item">
+                    <a href="users.html" class="nav-link">
+                        <i class="fas fa-users"></i>
+                        <span class="nav-text">Users</span>
+                    </a>
+                </div>
+                <div class="nav-item">
+                    <a href="careers.html" class="nav-link">
+                        <i class="fas fa-briefcase"></i>
+                        <span class="nav-text">Careers</span>
+                    </a>
+                </div>
+                <div class="nav-item">
+                    <a href="quizzes.html" class="nav-link active">
+                        <i class="fas fa-question-circle"></i>
+                        <span class="nav-text">Quizzes</span>
+                    </a>
+                    <div class="nav-submenu">
+                        <a href="quizzes.html" class="nav-link active">
+                            <i class="fas fa-list"></i>
+                            <span class="nav-text">Question List</span>
+                        </a>
+                        <a href="quiz-form.html" class="nav-link">
+                            <i class="fas fa-plus"></i>
+                            <span class="nav-text">Add/Edit Question</span>
+                        </a>
+                        <a href="quiz-attempts.html" class="nav-link">
+                            <i class="fas fa-chart-bar"></i>
+                            <span class="nav-text">Quiz Attempts</span>
+                        </a>
+                    </div>
+                </div>
+                <div class="nav-item">
+                    <a href="multimedia.html" class="nav-link">
+                        <i class="fas fa-play-circle"></i>
+                        <span class="nav-text">Multimedia</span>
+                    </a>
+                </div>
+                <div class="nav-item">
+                    <a href="success-stories.html" class="nav-link">
+                        <i class="fas fa-star"></i>
+                        <span class="nav-text">Success Stories</span>
+                    </a>
+                </div>
+                <div class="nav-item">
+                    <a href="resources.html" class="nav-link">
+                        <i class="fas fa-folder-open"></i>
+                        <span class="nav-text">Resources</span>
+                    </a>
+                </div>
+                <div class="nav-item">
+                    <a href="feedback.html" class="nav-link">
+                        <i class="fas fa-comments"></i>
+                        <span class="nav-text">Feedback</span>
+                    </a>
+                </div>
+                <div class="nav-item">
+                    <a href="reports.html" class="nav-link">
+                        <i class="fas fa-chart-line"></i>
+                        <span class="nav-text">Reports & Exports</span>
+                    </a>
+                </div>
+                <div class="nav-item">
+                    <a href="profile.html" class="nav-link">
+                        <i class="fas fa-user-cog"></i>
+                        <span class="nav-text">Admin Profile</span>
+                    </a>
+                </div>
+                <div class="nav-item">
+                    <a href="settings.html" class="nav-link">
+                        <i class="fas fa-cogs"></i>
+                        <span class="nav-text">Settings</span>
+                    </a>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <header class="page-header">
+                <h1 class="page-title">Quiz Management</h1>
+                <p class="page-subtitle">Manage quiz questions and assessments</p>
+            </header>
+
+            <div class="page-content">
+                <!-- Filters and Actions -->
+                <div class="card mb-4">
+                    <div class="card-body">
+                        <div class="d-flex justify-content-between align-items-center mb-3">
+                            <div class="d-flex gap-3">
+                                <div class="form-group mb-0">
+                                    <select class="form-control form-select">
+                                        <option value="">All Categories</option>
+                                        <option value="technology">Technology</option>
+                                        <option value="data-science">Data Science</option>
+                                        <option value="design">Design</option>
+                                        <option value="marketing">Marketing</option>
+                                    </select>
+                                </div>
+                                <div class="form-group mb-0">
+                                    <select class="form-control form-select">
+                                        <option value="">All Difficulty</option>
+                                        <option value="easy">Easy</option>
+                                        <option value="medium">Medium</option>
+                                        <option value="hard">Hard</option>
+                                    </select>
+                                </div>
+                                <div class="form-group mb-0">
+                                    <input type="text" class="form-control" placeholder="Search questions...">
+                                </div>
+                                <button class="btn btn-primary">
+                                    <i class="fas fa-search"></i> Search
+                                </button>
+                            </div>
+                            <a href="quiz-form.html" class="btn btn-success">
+                                <i class="fas fa-plus"></i> Add New Question
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Quiz Questions Table -->
+                <div class="card">
+                    <div class="card-header">
+                        <h3 class="card-title">All Quiz Questions</h3>
+                        <p class="card-subtitle">Total: 245 questions</p>
+                    </div>
+                    <div class="table-container">
+                        <table class="table">
+                            <thead>
+                                <tr>
+                                    <th class="sortable">Question</th>
+                                    <th class="sortable">Category</th>
+                                    <th class="sortable">Difficulty</th>
+                                    <th class="sortable">Attempts</th>
+                                    <th>Actions</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>
+                                        <div>
+                                            <div class="fw-bold">What is your primary interest in technology?</div>
+                                            <div class="text-muted" style="font-size: 0.8rem;">
+                                                A) Frontend Development B) Backend Development C) Data Analysis D) Mobile Apps
+                                            </div>
+                                        </div>
+                                    </td>
+                                    <td><span class="badge badge-info">Technology</span></td>
+                                    <td><span class="badge badge-success">Easy</span></td>
+                                    <td>1,234</td>
+                                    <td>
+                                        <div class="btn-group">
+                                            <button class="btn btn-sm btn-outline-primary">
+                                                <i class="fas fa-eye"></i>
+                                            </button>
+                                            <a href="quiz-form.html?id=1" class="btn btn-sm btn-warning">
+                                                <i class="fas fa-edit"></i>
+                                            </a>
+                                            <button class="btn btn-sm btn-danger btn-delete" data-item="question" data-id="1">
+                                                <i class="fas fa-trash"></i>
+                                            </button>
+                                        </div>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <div>
+                                            <div class="fw-bold">Which programming language would you like to master?</div>
+                                            <div class="text-muted" style="font-size: 0.8rem;">
+                                                A) JavaScript B) Python C) Java D) C++
+                                            </div>
+                                        </div>
+                                    </td>
+                                    <td><span class="badge badge-primary">Data Science</span></td>
+                                    <td><span class="badge badge-warning">Medium</span></td>
+                                    <td>987</td>
+                                    <td>
+                                        <div class="btn-group">
+                                            <button class="btn btn-sm btn-outline-primary">
+                                                <i class="fas fa-eye"></i>
+                                            </button>
+                                            <a href="quiz-form.html?id=2" class="btn btn-sm btn-warning">
+                                                <i class="fas fa-edit"></i>
+                                            </a>
+                                            <button class="btn btn-sm btn-danger btn-delete" data-item="question" data-id="2">
+                                                <i class="fas fa-trash"></i>
+                                            </button>
+                                        </div>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <div>
+                                            <div class="fw-bold">What type of design projects interest you most?</div>
+                                            <div class="text-muted" style="font-size: 0.8rem;">
+                                                A) Web Design B) Mobile UI C) Brand Identity D) User Research
+                                            </div>
+                                        </div>
+                                    </td>
+                                    <td><span class="badge badge-warning">Design</span></td>
+                                    <td><span class="badge badge-danger">Hard</span></td>
+                                    <td>654</td>
+                                    <td>
+                                        <div class="btn-group">
+                                            <button class="btn btn-sm btn-outline-primary">
+                                                <i class="fas fa-eye"></i>
+                                            </button>
+                                            <a href="quiz-form.html?id=3" class="btn btn-sm btn-warning">
+                                                <i class="fas fa-edit"></i>
+                                            </a>
+                                            <button class="btn btn-sm btn-danger btn-delete" data-item="question" data-id="3">
+                                                <i class="fas fa-trash"></i>
+                                            </button>
+                                        </div>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <div class="card-footer">
+                        <div class="d-flex justify-content-between align-items-center">
+                            <div class="text-muted">
+                                Showing 1-3 of 245 questions
+                            </div>
+                            <div class="btn-group">
+                                <button class="btn btn-sm btn-outline-primary" disabled>
+                                    <i class="fas fa-chevron-left"></i> Previous
+                                </button>
+                                <button class="btn btn-sm btn-primary">1</button>
+                                <button class="btn btn-sm btn-outline-primary">2</button>
+                                <button class="btn btn-sm btn-outline-primary">3</button>
+                                <button class="btn btn-sm btn-outline-primary">
+                                    Next <i class="fas fa-chevron-right"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="js/admin-dashboard.js"></script>
+</body>
+</html>
